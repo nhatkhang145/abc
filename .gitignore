@@ -1,0 +1,74 @@
+# === Gradle ===
+.gradle/
+build/
+
+# === Android/Java build outputs ===
+*.apk
+*.ap_
+*.aab
+*.apks
+*.dex
+*.class
+
+# === Android Studio / IntelliJ IDEA ===
+*.iml
+*.ipr
+*.iws
+.idea/
+# Keep shared code style / inspections / run configs
+!.idea/codeStyles/
+!.idea/codeStyles/**
+!.idea/inspectionProfiles/
+!.idea/inspectionProfiles/**
+!.idea/runConfigurations/
+!.idea/runConfigurations/**
+
+# === Personal IDE files (per-user) ===
+.idea/workspace.xml
+.idea/copilot.data.migration.*.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/github-copilot-workspace.xml
+
+# === Local configuration & secrets ===
+local.properties
+**/local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+key.properties
+*.env
+.env
+# Custom sensitive artifacts (as requested)
+genmini/
+ai/
+*.ai
+
+# === Logs & test outputs ===
+*.log
+**/logs/
+**/log/
+**/reports/
+**/test-results/
+**/androidTest-results/
+**/coverage/
+lint-results*.xml
+lint-report*.html
+
+# === Native (C/C++) build outputs ===
+.cxx/
+.externalNativeBuild/
+
+# === OS generated files ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Misc Android Studio outputs ===
+captures/
+out/
+

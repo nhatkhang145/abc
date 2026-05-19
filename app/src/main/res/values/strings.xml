@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AppOrderMonAn</string>
+    <string name="app_brand">Zappy</string>
+    <string name="utilities_title">Tiện ích</string>
+    <string name="utilities_subtitle">Quản lý tài khoản</string>
+    <string name="user_name">Nguyen Van A</string>
+    <string name="user_initials">NA</string>
+    <string name="security_section_title">Bảo mật &amp; Tài khoản</string>
+    <string name="change_password">Đổi mật khẩu</string>
+    <string name="change_password_desc">ập nhật mật khẩu định kỳ\nde bảo vệ tài khoản</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="nav_order">Order</string>
+    <string name="nav_diagram">Sơ đồ</string>
+    <string name="nav_utilities">Tiện ích</string>
+</resources>
